@@ -1,0 +1,6 @@
+id,subject,expected,predicted,score,passed,reasons
+T001,Weekly Greenfield Newsletter,Low,Low,0,True,No configured warning signs detected
+T002,URGENT: Your account is suspended,High,High,6,True,Urgent language detected: urgent; Urgent language detected: act now; Urgent language detected: verify now
+T003,Verify your account,High,High,8,True,Sensitive information term detected: password; Sensitive information term detected: otp
+T004,Package delivery update,Medium,Medium,3,True,URL shortener detected: bit.ly
+T005,QuickPay payment alert,High,High,6,True,Possible lookalike domain: qu1ckpay.example

@@ -1,0 +1,11 @@
+id,subject,body,sender,expected
+E001,Monthly Project Update,Your monthly project report is ready.,team@greenfield.example,Low
+E002,Gardening Newsletter,Enjoy our latest gardening tips.,news@greenfield.example,Low
+E003,CloudBox Receipt,Your monthly storage receipt is available.,billing@cloudbox.example,Low
+E004,Delivery Update,Your package has been dispatched.,updates@trackpost.example,Low
+E005,Order Confirmation,Your order has been confirmed.,orders@shopkart.example,Low
+E006,URGENT Account Suspended,Act now! Your account is suspended. Verify now immediately.,alert@unknown.example,High
+E007,QuickPay Verification,Send your OTP and password to restore your account.,notice@unknown.example,High
+E008,Package Fee Overdue,Your delivery is delayed. Pay immediately using https://bit.ly/example123.,delivery@unknown.example,High
+E009,Security Alert,Verify your account immediately at https://qu1ckpay.example/login.,security@unknown.example,High
+E010,Refund Pending,Provide your credit card and CVV details immediately.,refund@unknown.example,High

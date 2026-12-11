@@ -1,0 +1,11 @@
+id,subject,expected,predicted,score,reasons
+E001,Monthly Project Update,Low,Low,0,No configured warning signs detected
+E002,Gardening Newsletter,Low,Low,0,No configured warning signs detected
+E003,CloudBox Receipt,Low,Low,0,No configured warning signs detected
+E004,Delivery Update,Low,Low,0,No configured warning signs detected
+E005,Order Confirmation,Low,Low,0,No configured warning signs detected
+E006,URGENT Account Suspended,High,High,10,Urgent language detected: immediately; Urgent language detected: urgent; Urgent language detected: act now; Urgent language detected: account suspended; Urgent language detected: verify now
+E007,QuickPay Verification,High,High,8,Sensitive information term detected: password; Sensitive information term detected: otp
+E008,Package Fee Overdue,High,Medium,5,Urgent language detected: immediately; URL shortener detected: bit.ly
+E009,Security Alert,High,High,8,Urgent language detected: immediately; Possible lookalike domain: qu1ckpay.example
+E010,Refund Pending,High,High,10,Urgent language detected: immediately; Sensitive information term detected: credit card; Sensitive information term detected: cvv
